@@ -8,3 +8,14 @@
 ## Prepare translation
    1. Fork the repository to your own repository
       * login and goto https://github.com/kubernetes-docs-cn/kubernetes-docs-cn.git
+      * click Fork and choose your own personal account
+   2. Clone the repository
+      * git clone git@github.com:${USER_NAME}/kubernetes-docs-cn/kubernetes-docs-cn.git
+   3. Add upstream to your repository
+      * git remote add upstream git@github.com:kubernetes-docs-cn/kubernetes-docs-cn.git
+      * Add the “PullRequest” Git alias (macro) to your Git config edit .git/config and add the following lines:
+       
+```
+       [alias]
+           pr = "!f() { git fetch upstream pull/$1/head:pr/$1; }; f"
+```
