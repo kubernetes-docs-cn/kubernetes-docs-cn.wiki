@@ -19,3 +19,8 @@
        [alias]
            pr = "!f() { git fetch upstream pull/$1/head:pr/$1; }; f"
 ```
+
+   4. Catch up with latest updates:
+      * git checkout cn
+      * git pull --rebase upstream cn
+      * 确定好你目前正在翻译的章节
