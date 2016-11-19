@@ -25,7 +25,7 @@
       * git checkout cn 
       * git pull --rebase upstream cn  
       * 确定好你目前正在翻译的内容, excel里面有每个人负责翻译的部分
-      * git checkout -b chapter/title 
+      * git checkout -b xxx/xxx  #如: guides/Getting_Started_part1 表示guides部分Getting_Started的第一篇
    5. Translate
    6. Send pull request
    7. Wait for review
