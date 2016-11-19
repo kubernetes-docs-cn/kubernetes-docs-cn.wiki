@@ -25,8 +25,7 @@
       * 确定好你目前正在翻译的内容, excel里面有每个人负责翻译的部分
       * git checkout guides    **#guides替换为你要翻译的部分**
       * git pull --rebase upstream guides  **#guides 替换为你要翻译的部分**
-      * git checkout -b chapter/title
-   
+      * git checkout -b chapter/title 
    5. Translate
    6. Send pull request
    7. Wait for review
