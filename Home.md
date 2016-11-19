@@ -15,12 +15,21 @@
       * git remote add upstream git@github.com:kubernetes-docs-cn/kubernetes-docs-cn.git
       * Add the “PullRequest” Git alias (macro) to your Git config edit .git/config and add the following lines:
        
-```
+   ```
        [alias]
            pr = "!f() { git fetch upstream pull/$1/head:pr/$1; }; f"
-```
+   ```
 
+   
    4. Catch up with latest updates:
-      * git checkout cn
-      * git pull --rebase upstream cn
-      * 确定好你目前正在翻译的章节
+      * 确定好你目前正在翻译的内容, excel里面有每个人负责翻译的部分
+      * git checkout guides    **#guides替换为你要翻译的部分**
+      * git pull --rebase upstream guides  **#guides 替换为你要翻译的部分**
+      * git checkout -b chapter/title
+   
+   5. Translate
+   6. Send pull request
+   7. Wait for review
+   8. Review and modify
+   9. Wait for merge
+   10. Merge to guides branch 
